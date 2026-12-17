@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff0080, #ff8c00, #ffee00, #00e676, #00b0ff, #a100ff);
+    background-size: 400% 400%;
+    animation: rainbow 8s ease infinite;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.92);
+    width: 100%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+h1 {
+    color: #ff3e8a;
+    margin: 0;
+}
+
+.subtitle {
+    color: #777;
+}
+
+.question-block {
+    background: #fff0f7;
+    border: 2px solid #ff8ac2;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 20px 0;
+    text-align: right;
+}
+
+.question-block:nth-child(2n) {
+    background: #e8f8ff;
+    border-color: #4dc3ff;
+}
+
+.question-block:nth-child(3n) {
+    background: #fffbe0;
+    border-color: #ffd700;
+}
+
+.question-block:nth-child(4n) {
+    background: #eaffea;
+    border-color: #4dff88;
+}
+
+.question-block h2 {
+    font-size: 19px;
+    color: #333;
+    margin: 0 0 12px 0;
+}
+
+.answer-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 2px solid #ffd0e3;
+    background: white;
+    border-radius: 15px;
+    font-size: 17px;
+    cursor: pointer;
+    text-align: right;
+}
+
+.answer-btn:hover {
+    background: #ffd0e3;
+}
+
+.answer-btn.correct {
+    background: #2ecc71 !important;
+    color: white;
+    border-color: #27ae60;
+}
+
+.answer-btn.wrong {
+    background: #e74c3c !important;
+    color: white;
+    border-color: #c0392b;
+}
+
+#finish-btn,
+#result button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    border: none;
+    background: #ff3e8a;
+    color: white;
+    font-size: 17px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
